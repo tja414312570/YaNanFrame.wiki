@@ -1,5 +1,4 @@
 # servlet部分
-
 ### 路径映射
 * 路劲匹配:*单层路径，?不包含"/"字符的单个字符，**任意层字符。详细参考StringUtil.matchURI
 * 所有路劲支持需要传递@RequestMapping及其扩展注解
