@@ -32,6 +32,7 @@
     * [更多使用](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
     * [默认支持的注解](https://github.com/tja414312570/YaNanFrame/wiki/xmlHelperDefault)
     * [扩展支持的类型、注解](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
+* [ant路径匹配](https://github.com/tja414312570/YaNanFrame/wiki/antPath)
 ## 所有组件
 * [mvc组件](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## Information
