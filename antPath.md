@@ -12,30 +12,22 @@ public class Main {
 	public static void main(String[] args) {
 		Matcher matcher = com.YaNan.frame.util.PathMatcher.match("/ab{1*}c{2??}c{3*}/{4**}/{5?5}/{6**}/ds/**rd**", 
 				"/abxdfercdfcx/llll/sejlf/asdkfelrj/skdfds/s/h/asleje/dsdfds/ds/dsee/lsete/rd/ds/rd/rter")		;
-		System.out.println(matcher.isMatch());
+		System.out.println("匹配结果："+matcher.isMatch());
 		for(Token token : matcher.getTokens())
-			System.out.println(token);
+			if(token.getName()!=null)
+				System.out.println("变量名："+token.getName()+" 变量值:"+token.getValue());
 	}
 }
+
 
 ```
 输出结果
 ```java
-true
-Token [index=0, token=/ab, name=null, value=null, type=0]
-Token [index=1, token=*, name=1, value=xdfer, type=1]
-Token [index=2, token=c, name=null, value=null, type=0]
-Token [index=3, token=??, name=2, value=df, type=3]
-Token [index=4, token=c, name=null, value=null, type=0]
-Token [index=5, token=*, name=3, value=x, type=1]
-Token [index=6, token=/, name=null, value=null, type=0]
-Token [index=7, token=**, name=4, value=llll, type=2]
-Token [index=8, token=/, name=null, value=null, type=0]
-Token [index=9, token=?????, name=5, value=sejlf, type=3]
-Token [index=10, token=/, name=null, value=null, type=0]
-Token [index=11, token=**, name=6, value=asdkfelrj/skdfds/s/h/asleje/dsdfds, type=2]
-Token [index=12, token=/ds/, name=null, value=null, type=0]
-Token [index=13, token=**, name=null, value=dsee/lsete/, type=2]
-Token [index=14, token=rd, name=null, value=null, type=0]
-Token [index=15, token=**, name=null, value=/ds/rd/rter, type=2]
+匹配结果：true
+变量名：1 变量值:xdfer
+变量名：2 变量值:df
+变量名：3 变量值:x
+变量名：4 变量值:llll
+变量名：5 变量值:sejlf
+变量名：6 变量值:asdkfelrj/skdfds/s/h/asleje/dsdfds
 ```
