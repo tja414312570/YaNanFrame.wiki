@@ -30,7 +30,7 @@
 * [config](https://github.com/tja414312570/YaNanFrame/wiki/)
 * [XMLHelper](https://github.com/tja414312570/YaNanFrame/wiki/xmlHelper)
     * [更多使用](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
-    * [默认支持的注解](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
+    * [默认支持的注解](https://github.com/tja414312570/YaNanFrame/wiki/xmlHelperDefault)
     * [扩展支持的类型、注解](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
 ## 所有组件
 * [mvc组件](https://github.com/tja414312570/YaNanFrame/wiki/)
