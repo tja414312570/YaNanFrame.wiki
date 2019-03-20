@@ -19,7 +19,7 @@
     * [对象编程](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [对象编程可用注解](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Mapper文件模式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [组件化编程](https://github.com/tja414312570/YaNanFrame/plugin)
+* [组件化编程](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
     * [初始化组件上下文](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [定义服务组件](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [定义服务实体](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
