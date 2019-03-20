@@ -1,13 +1,13 @@
 # YaNanFrame 2.0 - PLUGIN
 
-         PLUGINPLUGIN    PLUG        PLUG       PLUG    PLUGINPLUGIN   PLUGINPLUGIN  PLUG         PLUG
-        PLUG      PLUG  PLUG        PLUG       PLUG   PLUG                 PLUG      PLUGPLUG     PLUG
-       PLUG      PLUG  PLUG        PLUG       PLUG  PLUG                  PLUG      PLUG PLUG    PLUG
-      PLUG      PLUG  PLUG        PLUG       PLUG  PLUG                  PLUG      PLUG  PLUG   PLUG
-     PLUGPLUGPLUGI   PLUG        PLUG       PLUG  PLUG      PLUGINP     PLUG      PLUG   PLUG  PLUG
-    PLUG            PLUG        PLUG       PLUG  PLUG         PLUG     PLUG      PLUG    PLUG PLUG
-   PLUG            PLUG        PLUG       PLUG    PLUG       PLUG     PLUG      PLUG     PLUGINPL
-  PLUG            PLUGINPLUGI  PLUGINPLUGINP       PLUGINPLUGIN   PLUGINPLUGIN PLUG         PLUG
+           PLUGINPLUGIN    PLUG        PLUG       PLUG    PLUGINPLUGIN   PLUGINPLUGIN  PLUG         PLUG
+          PLUG      PLUG  PLUG        PLUG       PLUG   PLUG                 PLUG      PLUGPLUG     PLUG
+         PLUG      PLUG  PLUG        PLUG       PLUG  PLUG                  PLUG      PLUG PLUG    PLUG
+        PLUG      PLUG  PLUG        PLUG       PLUG  PLUG                  PLUG      PLUG  PLUG   PLUG
+       PLUGPLUGPLUGI   PLUG        PLUG       PLUG  PLUG      PLUGINP     PLUG      PLUG   PLUG  PLUG
+      PLUG            PLUG        PLUG       PLUG  PLUG         PLUG     PLUG      PLUG    PLUG PLUG
+     PLUG            PLUG        PLUG       PLUG    PLUG       PLUG     PLUG      PLUG     PLUGINPL
+    PLUG            PLUGINPLUGI  PLUGINPLUGINP       PLUGINPLUGIN   PLUGINPLUGIN PLUG         PLUG
     
 ## 介绍
 基于AOP的编程模式，自带mvc组件，持久层组件，基于AOP的设计模式，用接口规范您的代码，实现团队解耦。用JAVA Bean来做数据库对象，让您无需知道sql就可以实现数据库的CURD，支持子查询，联表查询。将项目的各种模块声明为Service，通过PluginFactory来管理Service的创建，装配，注入。
