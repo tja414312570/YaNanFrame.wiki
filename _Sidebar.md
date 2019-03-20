@@ -12,10 +12,20 @@
 
 ## API
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-* [Ask a question](http://stackoverflow.com/search?q=kingfisher)
-* [Submit an issue](https://github.com/onevcat/Kingfisher/issues/new)
-* [Open a pull request](https://github.com/onevcat/Kingfisher/compare)
+* [MVC](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+    * [常用注解](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [持久化](http://stackoverflow.com/search?q=kingfisher)
+    * [初始化持久层](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [对象编程](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [对象编程可用注解](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [Mapper文件模式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [组件化编程](https://github.com/onevcat/Kingfisher/issues/new)
+    * [初始化组件上下文](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [定义服务组件](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [定义服务实体](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [Plugin.conf文件配置](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [注入bean的方式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [Hocon配置文件](https://github.com/onevcat/Kingfisher/compare)
 
 ## Information
 
