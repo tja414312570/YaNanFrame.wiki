@@ -14,3 +14,78 @@
  *
  */
 ```
+基础使用
+```java
+File file = new File("classpath:wrapper.xml");
+log.debug("scan wrap file : " + file.getAbsolutePath());
+XMLHelper helper = new XMLHelper(file, WrapperMapping.class);
+List<WrapperMapping> wrapps = helper.read();
+```
+一个基础的xml文件内容
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<wrapper namespace="com.YaNan.debug.test" database="YaNan_Account">
+	<select id="test" resultType="map">
+		SELECT * FROM test
+		<trim prefix = "where" prefixoverride="and or" suffix="" suffixoverride="and or">
+			<if test="id != null and id > 0">id = #{id}</if>
+			and
+			<if test = 'name!=null'>name like '%'||#{name}||'%'</if>
+		</trim>
+	</select>
+	<insert id="insert" resultType="int">
+		insert into test ( id , name ) values 
+		<foreach collection="list" index="index" item = "item" open="" separator="," close="">
+			<if test = "item.id != null">
+				( #{item.id} , #{item.name} )
+			</if>
+		</foreach>
+	</insert>
+</wrapper>
+```
+映射的java文件
+```java
+/**
+*外层包裹文件
+**/
+@Encode(ENCODEING.UTF16)
+@Element(name="wrapper")
+@FieldType(FieldTypes.ALL)
+public class WrapperMapping{
+	@Attribute
+	private String namespace;
+	@Attribute
+	private String database;
+	@Mapping(node = "select", target = SelectorMapping.class)
+	@Mapping(node = "insert", target = SelectorMapping.class)
+	@Mapping(node = "update", target = SelectorMapping.class)
+	@Mapping(node = "delete", target = SelectorMapping.class)
+	@Mapping(node = "sql", target = SelectorMapping.class)
+	private List<BaseMapping> baseMappings;
+}
+/**
+*内层包裹的SelectMapping SelectorMapping仅继承自BaseMapping，无任何特俗
+**/
+public abstract class BaseMapping {
+	@XmlFile
+	protected String xmlFile;
+	@NodeName
+	protected String node;
+	@Attribute
+	protected String id;
+	@Attribute
+	protected String resultType;
+	@Attribute
+	protected String parameterType;
+	@Value
+	protected String content;
+	protected WrapperMapping wrapperMapping;
+	@AsXml
+	protected String xml;
+	@Mapping(node = "trim", target = Trim.class)
+	@Mapping(node = "if", target = IF.class)
+	@Mapping(node = "foreach", target = ForEach.class)
+	@Mapping(node = "include", target = Include.class)
+	protected List<TagSupport> tags;
+}
+```
