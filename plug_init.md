@@ -1,0 +1,19 @@
+#当程序调用BeanFactory时，程序就会自动初始化
+#在Web项目中，想要在服务启动时跟随启动，需要在Web.xml中配置监听
+```
+ <!-- 
+  	如果不使用参数，默认加载classpath下所有的.conf文件
+   -->
+  <context-param> 
+        <param-name>contextConfigure</param-name> 
+        <param-value> 
+            /WEB-INF/classes/plugin.conf
+        </param-value> 
+   </context-param> 
+   <!-- 
+   	设置监听器
+    -->
+   <listener>
+        <listener-class>com.YaNan.frame.plugin.PluginAppincationContext</listener-class>
+    </listener>
+```
