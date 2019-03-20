@@ -1,33 +1,33 @@
 ## 介绍
 
-* [Getting Started with plugin](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-    * [Install Plugin](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [Getting Started with plugin](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [Install Plugin](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [Cheat Sheet](https://github.com/tja414312570/YaNanFrame/wiki/)
+* [API Reference](https://github.com/tja414312570/YaNanFrame/wiki/)
 
 ## 开始使用
 
-* [1.0 安装](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 HelloWorld](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [1.0 安装](https://github.com/tja414312570/YaNanFrame/wiki/)
+* [2.0 HelloWorld](https://github.com/tja414312570/YaNanFrame/wiki/)
 
 ## API
 
-* [MVC](https://github.com/onevcat/Kingfisher/wiki/FAQ)
-    * [常用注解](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [持久化](http://stackoverflow.com/search?q=kingfisher)
-    * [初始化持久层](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [对象编程](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [对象编程可用注解](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Mapper文件模式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [MVC](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [常用注解](https://github.com/tja414312570/YaNanFrame/wiki/)
+* [持久化](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [初始化持久层](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [对象编程](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [对象编程可用注解](https://github.com/tja414312570/YaNanFrame/wiki/)
+    * [Mapper文件模式](https://github.com/tja414312570/YaNanFrame/wiki/)
 * [组件化编程](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
-    * [初始化组件上下文](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [定义服务组件](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [定义服务实体](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Plugin.conf文件配置](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [注入bean的方式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Hocon配置文件](https://github.com/onevcat/Kingfisher/compare)
+    * [初始化组件上下文](https://github.com/tja414312570/YaNanFrame/wiki/plug_init)
+    * [定义服务组件](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
+    * [定义服务实体](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
+    * [Plugin.conf文件配置](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
+    * [注入bean的方式](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
+* [Hocon配置文件](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## 所有组件
-* [mvc组件](https://github.com/onevcat/Kingfisher/compare)
+* [mvc组件](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/tja414312570/YaNanFrame/wiki/)
