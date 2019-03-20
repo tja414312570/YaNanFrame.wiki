@@ -26,6 +26,9 @@
     * [Plugin.conf文件配置](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
     * [注入bean的方式](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
 * [Hocon配置文件](https://github.com/tja414312570/YaNanFrame/wiki/)
+## 工具类
+* [config](https://github.com/tja414312570/YaNanFrame/wiki/)
+* [xmlHelper](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## 所有组件
 * [mvc组件](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## Information
