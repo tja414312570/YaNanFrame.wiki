@@ -1,6 +1,20 @@
 #当程序调用BeanFactory时，程序就会自动初始化
-```xml
-Jedis jedis = PlugsFactory.getBean("jedis");
+```java
+package com.YaNan.test.plugin;
+
+import com.YaNan.frame.plugin.PlugsFactory;
+
+import redis.clients.jedis.Jedis;
+
+public class PluginInit {
+	public static void main(String[] args) {
+		PlugsFactory.init("classpath:*.conf");
+		Jedis jedis = PlugsFactory.getBean("jedis");
+		jedis.set("key1", "value1");
+		System.out.println(jedis.get("key1"));
+	}
+}
+
 ```
 #在Web项目中，想要在服务启动时跟随启动，需要在Web.xml中配置监听
 
