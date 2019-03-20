@@ -28,7 +28,7 @@
 * [Hocon配置文件](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## 工具类
 * [config](https://github.com/tja414312570/YaNanFrame/wiki/)
-* [xmlHelper](https://github.com/tja414312570/YaNanFrame/wiki/)
+* [XMLHelper](https://github.com/tja414312570/YaNanFrame/wiki/xmlHelper)
 ## 所有组件
 * [mvc组件](https://github.com/tja414312570/YaNanFrame/wiki/)
 ## Information
