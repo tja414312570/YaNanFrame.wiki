@@ -1,4 +1,4 @@
-## [介绍](https://github.com/tja414312570/YaNanFrame/wiki/)
+## [介绍](https://github.com/tja414312570/YaNanFrame/wiki/home)
 
 ## 开始使用
 
