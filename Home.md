@@ -38,6 +38,10 @@
     * [Plugin.conf文件配置](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [注入bean的方式](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * [Hocon配置文件](https://github.com/onevcat/Kingfisher/compare)
+* [切面编程](https://github.com/onevcat/Kingfisher/issues/new)
+    * [构造器拦截](https://github.com/onevcat/Kingfisher/wiki/aopConstructor)
+    * [方法拦截](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+    * [注入Field](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 ## 所有组件
 * [mvc组件](https://github.com/onevcat/Kingfisher/compare)
 ## Information
