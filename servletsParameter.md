@@ -1,6 +1,6 @@
 # 参数
 ## 默认参数由DefaultParameterHandler提供，支持基本数据类型，String、普通pojo类型，路劲变量。支持Field和Parameter两种形式
-## 组件默认支持的参数注解：（所有有name属性的组件，如果name属性不为""空字符，会以修饰的参数名为获取的名称）
+### 组件默认支持的参数注解：（所有有name属性的组件，如果name属性不为""空字符，会以修饰的参数名为获取的名称）
 * @RequestParam:获取请求参数,可以获取Get方式中url中参数，post中url的参数以及请求体的参数。请求体如果和url中参数名重复会覆盖Get中参数。
 * @ReauestBody：获取请求体参数，需要表单提交形式为 application/x-www-form-urlencoded ,否则会乱码
 * @CookieValue:如果修饰的是非数组参数，则获取此cookie获取的名称的第一个，否则返回cookie中此名的数组。
