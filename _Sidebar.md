@@ -40,7 +40,7 @@
     * [创建一个Action](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
     * [发起一个通知](https://github.com/tja414312570/YaNanFrame/wiki/plugin)
 * [切面编程](https://github.com/tja414312570/YaNanFrame/wiki/aop)
-    * [构造器拦截器InstanceHandler](https://github.com/tja414312570/YaNanFrame/wiki/FieldHandler)
+    * [构造器拦截器InstanceHandler](https://github.com/tja414312570/YaNanFrame/wiki/InstanceHandler)
     * [Field初始化](https://github.com/tja414312570/YaNanFrame/wiki/FieldHandler)
     * [方法拦截器](https://github.com/tja414312570/YaNanFrame/wiki/InvokeHandler)
 * [Hocon配置文件](https://github.com/tja414312570/YaNanFrame/wiki/)
