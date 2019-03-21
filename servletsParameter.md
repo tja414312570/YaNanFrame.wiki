@@ -25,3 +25,6 @@
 * 当匹配的参数为一个pojo时，支持pojo的获取，此对象需要一个无参的构造方法，不能是一个接口。
 * 此pojo对象的Filed可以使用以上的所有参数方式。
 * 此pojo将通过PlugFactory代理，使用cglib代理方式
+## 扩展参数
+* @TokenAttribute:获取Token中的属性，由Token组件的TokenParameterHandler提供
+* File,FileItem:获取上传的文件，由MultiFormParameterHandler提供，依赖commons-fileupload
