@@ -1,0 +1,27 @@
+# 参数
+## 默认参数由DefaultParameterHandler提供，支持基本类型，String，普通pojo类型，路劲变量。支持Field和Parameter两种形式
+## 组件默认支持的参数注解：（所有有name属性的组件，如果name属性不为""空字符，会以修饰的参数名为获取的名称）
+* @RequestParam:获取请求参数,可以获取Get方式中url中参数，post中url的参数以及请求体的参数。请求体如果和url中参数名重复会覆盖Get中参数。
+* @ReauestBody：获取请求体参数，需要表单提交形式为 application/x-www-form-urlencoded ,否则会乱码
+* @CookieValue:如果修饰的是非数组参数，则获取此cookie获取的名称的第一个，否则返回cookie中此名的数组。
+* @SessionAttributes:获取Session中此参数获取的名称的属性值。
+* @PathVariable:获取路径变量
+* @RequestHeader:获取请求头
+* @UUID:获取一个随机UUID
+* @Date:获取当前的时间值
+* @Service:获取Service
+## 非注解参数
+* HttpServletRequest:获取当前请求的HttpServletRequest对象
+* HttpServletResponse:获取当前请求的HttpServletResponse对象
+* Model:获取当前请求的数据模型接口，使用与JSTL
+* Map:获取当前请求的所有参数
+* PrintWriter或Writer:获取当前请求响应的打印流
+* OutputStream:获取去当前请求响应的输出流
+* InputStream:获取当前请求的输入流
+* HttpSession:获取当前请求的HttpSession对象
+* Cookie[]:获取当前请求的Cookie数组
+* Local:获取当前请求的Local对象
+## pojo支持
+* 当匹配的参数为一个pojo时，支持pojo的获取，此对象需要一个无参的构造方法，不能是一个接口。
+* 此pojo对象的Filed可以使用以上的所有参数方式。
+* 此pojo将通过PlugFactory代理，使用cglib代理方式
