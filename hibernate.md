@@ -12,3 +12,5 @@ Mysql
 ## Mapper文件：
 支持以SqlSession的方式调用Mapper文件的sql，支持Mapper映射到接口
 ## 可扩展SQLSession，可扩展ORM构造器，可扩展Mapper标签（需要扩展对应的标签实体类和sql生成方案）
+## 自动创建数据库、数据表
+定义为数据表的模型会在服务器启动时创建对应的数据表，会自动生成配置文件中的数据库
