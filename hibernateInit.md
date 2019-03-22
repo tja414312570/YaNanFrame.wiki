@@ -10,6 +10,9 @@
 		username 数据库用户名
 		password 数据库密码
 		start 服务器启动时就初始化
+                min 连接池最小数 默认2
+                max 连接池最大数 默认4
+      <wrapper>里为映射文件地址，多个用逗号分开
 	 -->
 	<wrapper>classpath:wrapper/**.xml</wrapper>
 	<dataBase name="YaNan_SYSTEM">
