@@ -3,6 +3,7 @@
 ## 启用热更新：plugins中添加组件com.YaNan.test.dynamic.ClassHotUpdater
 ## 如何获取到更新的类容？
 * 实现com.YaNan.frame.plugin.hot.ClassUpdateListener接口,
+* 在配置文件中或使用注解声明为注册器
 * 方法 updateClass：当检测到类更新时调用此方法
   * originClass : 原始类
   * updateClass : 目标类
