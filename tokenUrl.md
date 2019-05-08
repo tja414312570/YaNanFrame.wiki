@@ -15,6 +15,9 @@
 *  failed：当验证失败跳转的地址
 
 # 您也可以在Bean 类进行配置，通过注解的形式
+# 需要注意的是：
+*  当@Authentication 修饰类时，表明此类下所有方法映射的请求都会被认证，此时可以通过@Chain放行某些接口
+*  当@Authentication 修饰方法时，只对修饰的方法进行认证
 *  认证注解
 ```java
 	package com.YaNan.frame.servlets.session.annotation;
