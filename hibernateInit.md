@@ -33,3 +33,4 @@
 	</dataBase>
 </Hibernate>
 ```
+*  添加Plugin配置 com.YaNan.frame.hibernate.database.HibernateContextInit,##组件类
