@@ -20,14 +20,14 @@
 		<host>localhost</host>
 		<port>3306</port>
 		<username>root</username>
-		<password>tja950233140710W</password>
+		<password>123</password>
 	</dataBase>
 	<dataBase name="YaNan_Account">
 		<driver>com.mysql.jdbc.Driver</driver>
 		<host>localhost</host>
 		<port>3306</port>
 		<username>root</username>
-		<password>tja950233140710W</password>
+		<password>123</password>
 		<min>20</min>
 		<max>120</max>
 	</dataBase>
